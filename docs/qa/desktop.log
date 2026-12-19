@@ -1,0 +1,21 @@
+ok  add artifact                       -> Added artifact 'Test' (ART-0011)
+ok  edit artifact                      -> Updated artifact 'Test' (ART-0011)
+ok  move to hall                       -> Moved 'Test' to Hall of Kings A2
+ok  move to storage                    -> Moved 'Test' to storage S-04
+ok  delete artifact                    -> Deleted artifact 'Test' (ART-0011)
+ok  create hall                        -> Created gallery 'Test'
+ok  edit hall                          -> Updated gallery 'Test'
+ok  place on free showcase             -> Moved 'Seated Scribe Statue' to Hall of Kings A2
+ok  remove empty hall                  -> Removed gallery 'Test'
+ok  register visitor                   -> Visitor 'Smoke Tester' joined the entry line
+ok  admit next                         -> Admitted visitor 'Lucas Farouk'
+ok  add tour                           -> Scheduled tour 'Test'
+ok  run next tour                      -> Started tour 'Kings and Gods Tour'
+ok  submit restoration                 -> Restoration requested for 'Seated Scribe Statue'
+ok  start next                         -> Started restoring 'Weathered Ushabti'
+ok  complete                           -> Finished restoring 'Book of the Dead Papyrus'
+ok  store on free shelf                -> Moved 'Seated Scribe Statue' to storage S-04
+ok  archive story                      -> Archived story 'Test'
+ok  delete story                       -> Removed story 'Test'
+
+19 actions done through the UI, all undone -> data identical to the start

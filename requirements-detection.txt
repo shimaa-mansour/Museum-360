@@ -1,0 +1,2 @@
+# Same runtime as Hieroglyph AI (CLI and server share the detector).
+-r requirements-ai.txt

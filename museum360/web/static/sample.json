@@ -1,0 +1,9 @@
+{
+  "description": "Synthetic coordinates for interface testing only",
+  "image_width": 150, "image_height": 70,
+  "detections": [
+    {"code":"A1","box":[100,15,120,45],"confidence":0.92},
+    {"code":"N35","box":[60,15,80,45],"confidence":0.88},
+    {"code":"X1","box":[20,15,40,45],"confidence":0.82}
+  ]
+}

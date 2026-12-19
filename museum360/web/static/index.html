@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUSEUM 360 – Hieroglyph AI & Collections</title>
+  <link rel="icon" href="/assets/images/logo_eye_of_horus.png">
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/studio.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="/assets/images/logo_eye_of_horus.png" alt="">
+        <div>
+          <div class="brand-name">MUSEUM 360</div>
+          <div class="brand-sub">Egyptian Heritage</div>
+        </div>
+      </div>
+      <nav aria-label="Museum" id="nav"></nav>
+      <div class="saved"><span class="dot"></span>Saved automatically</div>
+    </aside>
+
+    <main class="main">
+      <header class="hero" id="hero">
+        <div class="hero-text">
+          <div class="eyebrow">Inscription workspace</div>
+          <h1 id="hero-title"></h1>
+          <div class="hero-tag" id="hero-tag"></div>
+          <div class="hero-sub" id="hero-sub"></div>
+        </div>
+        <div class="hero-tools">
+          <span class="chip" id="today"></span>
+          <button class="btn btn-primary" id="undo-btn" onclick="App.undo()">↶ Undo</button>
+        </div>
+      </header>
+      <section class="content" id="content"><div class="empty" role="status">Loading museum data…</div></section>
+    </main>
+  </div>
+
+  <div class="modal-back" id="modal-back" onclick="if(event.target===this)App.closeModal()">
+    <div class="modal" id="modal"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="tip" id="tip"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

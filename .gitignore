@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+data/*.json
+!data/.gitkeep
+models/hieroglyph/*
+!models/hieroglyph/.gitkeep
+data/*.json.tmp
+.env
+.env.*
+!.env.example
+shots/
+# Private / local-only files (never commit)
+delivery/
+evaluation/
+*.zip
+*.patch

@@ -1,0 +1,8 @@
+# The inference module needs only the standard library.
+# For the experiment notebooks (Google Colab):
+datasets
+gdown
+sacrebleu
+scikit-learn
+torch
+transformers

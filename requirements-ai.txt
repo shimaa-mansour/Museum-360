@@ -1,0 +1,3 @@
+# Optional local detection runtime; PyTorch is resolved by Ultralytics.
+-r requirements-image.txt
+ultralytics>=8.3,<9

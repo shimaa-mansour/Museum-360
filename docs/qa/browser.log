@@ -1,0 +1,28 @@
+ok  add artifact                   -> Added artifact 'Test Mask' (ART-0011)
+ok  edit artifact                  -> Updated artifact 'Test Mask II' (ART-0011)
+ok  move to hall                   -> Moved 'Test Mask II' to Hall of Kings A2
+ok  move to storage                -> Moved 'Test Mask II' to storage S-04
+ok  delete artifact                -> Deleted artifact 'Test Mask II' (ART-0011)
+ok  create hall                    -> Created gallery 'Test Hall'
+ok  edit hall                      -> Updated gallery 'Test Hall'
+ok  place on free showcase         -> Moved 'Seated Scribe Statue' to Test Hall A1
+ok  send showcase to storage       -> Moved 'Seated Scribe Statue' to storage S-04
+ok  remove empty hall              -> Removed gallery 'Test Hall'
+ok  register visitor               -> Visitor 'Smoke Tester' joined the entry line
+ok  admit next                     -> Admitted visitor 'Lucas Farouk'
+ok  add tour                       -> Scheduled tour 'Night Tour'
+ok  run next tour                  -> Started tour 'Kings and Gods Tour'
+ok  submit restoration             -> Restoration requested for 'Seated Scribe Statue'
+ok  start next                     -> Started restoring 'Weathered Ushabti'
+ok  complete                       -> Finished restoring 'Book of the Dead Papyrus'
+ok  store on free shelf            -> Moved 'Seated Scribe Statue' to storage S-05
+ok  archive story                  -> Archived story 'Smoke Story'
+ok  delete story                   -> Removed story 'Smoke Story'
+ok  AI upload / missing-model handling (no predictions)
+ok  direct Gardiner lookup without image or model (fixture corpus)
+ok  synthetic Colab JSON import and reading without weights
+ok  compare both directions with unique fixture support
+ok  synthetic QA fixture: image → boxes → sequence → corpus → Arabic rtl (not model accuracy)
+ok  all nine pages at 390px (no document overflow)
+
+20 actions done through the browser, all undone -> data identical to the start

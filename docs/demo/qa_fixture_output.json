@@ -1,0 +1,106 @@
+{
+  "warning": "SYNTHETIC QA FIXTURE: FIXED BOXES, NOT REAL MODEL PREDICTIONS OR ANCIENT TRANSLATION. Corpus-source labels follow the production loader contract.",
+  "response": {
+    "width": 150,
+    "height": 70,
+    "detections": [
+      {
+        "code": "A1",
+        "confidence": 0.92,
+        "box": [
+          100,
+          15,
+          120,
+          45
+        ],
+        "id": 0,
+        "uncertain": false
+      },
+      {
+        "code": "N35",
+        "confidence": 0.88,
+        "box": [
+          60,
+          15,
+          80,
+          45
+        ],
+        "id": 1,
+        "uncertain": false
+      },
+      {
+        "code": "X1",
+        "confidence": 0.82,
+        "box": [
+          20,
+          15,
+          40,
+          45
+        ],
+        "id": 2,
+        "uncertain": false
+      },
+      {
+        "code": "cartouche",
+        "confidence": 0.91,
+        "box": [
+          5,
+          5,
+          140,
+          60
+        ],
+        "id": 3,
+        "uncertain": false
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "sequence": [
+      "A1",
+      "N35",
+      "X1"
+    ],
+    "translation": {
+      "gardiner": "A1-N35-X1",
+      "transliteration": "QA-only transcription",
+      "translation": "Synthetic test text, not an ancient translation.",
+      "english": null,
+      "arabic": "نص تجريبي لاختبار العرض فقط",
+      "method": "corpus_retrieval",
+      "confidence": 1.0,
+      "verified": false,
+      "status": "exact_match",
+      "source": [
+        {
+          "id": "mummy-0",
+          "source": "MuMMy, via the training notebook",
+          "license": "CC BY-SA 4.0 (as stated in the notebook)"
+        }
+      ],
+      "arabic_method": "machine_translation",
+      "nearest": null,
+      "explanation": "Exact sign-sequence match in the corpus. Retrieved, not independently translated or verified."
+    },
+    "match": {
+      "gardiner": "A1-N35-X1",
+      "transcription": "QA-only transcription",
+      "translation": "Synthetic test text, not an ancient translation.",
+      "arabic": "نص تجريبي لاختبار العرض فقط",
+      "similarity": 1.0,
+      "certain": false,
+      "method": "corpus_retrieval",
+      "verified": false
+    },
+    "corpus_available": true,
+    "warning": "",
+    "layout": "rows",
+    "direction": "rtl",
+    "enhancement": "none",
+    "detection_threshold": 0.25
+  }
+}

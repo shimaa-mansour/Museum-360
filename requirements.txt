@@ -1,0 +1,2 @@
+# Python 3.10+ standard library only for museum management and browser UI.
+# Optional: requirements-ai.txt, requirements-test.txt, requirements-desktop.txt.
